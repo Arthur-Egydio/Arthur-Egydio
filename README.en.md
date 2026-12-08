@@ -30,11 +30,13 @@ I'm combining this hands-on operational experience with studies in **Computer En
 
 ### 🚀 Featured project
 
-**🤖 AI Agent for Timesheet Reporting**
+**🤖 [Timesheet Verification Agent](https://github.com/Arthur-Egydio/Agente-Conferencia-de-Ponto)**
 
-A Python agent that automates employee timesheet verification, automatically flagging inconsistencies — reducing manual work and errors in attendance control.
+An automation that checks, every day on its own, the employees' timesheets: it logs into the time-tracking system, reads the PDF report, applies the work schedule and Brazilian labor law rules (tolerance, lateness, overtime, floating holidays), and sends a formatted report to the manager's Telegram — with a two-layer scheduling setup so it never fails silently.
 
-*Private repository — available upon request.*
+Stack: Python · GitHub Actions · Telegram Bot API · coordinate-based PDF parsing
+
+**[→ View repository](https://github.com/Arthur-Egydio/Agente-Conferencia-de-Ponto)**
 
 ---
 
@@ -45,7 +47,7 @@ A Python agent that automates employee timesheet verification, automatically fla
 | **Programming** | Python |
 | **Project management** | WBS, scheduling, critical path, S-curve (planned vs. actual) |
 | **Finance and budgeting** | Quantity takeoffs, technical-commercial proposals, cost control |
-| **Productivity and automation** | ClickUp, report and document automation |
+| **Productivity and automation** | ClickUp, GitHub Actions, Telegram Bot API, report and document automation |
 | **Tools** | Advanced Excel, Git, GitHub |
 
 ---
