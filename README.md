@@ -2,7 +2,7 @@
 
 🇧🇷 Português | 🇺🇸 [Switch to English](./README.en.md)
 
-**Administrative and Financial Analyst** na [Usicald - Manutenção Industrial](https://www.usicald.com.br) | Cursando **Engenharia da Computação** (Univap) | Automatizando processos com **Python**
+**Analista Administrativo e Financeiro** na [Usicald - Manutenção Industrial](https://www.usicald.com.br) | Cursando **Engenharia da Computação** (Univap) | Automatizando processos com **Python**
 
 📍 Jacareí, São Paulo, Brasil
 
@@ -32,9 +32,14 @@ Estou unindo essa vivência operacional ao estudo de **Engenharia da Computaçã
 
 **🤖 [Agente de Conferência de Ponto](https://github.com/Arthur-Egydio/Agente-Conferencia-de-Ponto)**
 
-Automação que confere todos os dias, sozinha, o cartão de ponto dos colaboradores: entra no sistema de ponto, lê o espelho em PDF, aplica a jornada e as regras da CLT (tolerância, atrasos, horas extras, feriados móveis) e envia um relatório formatado no Telegram do gestor — com dupla camada de agendamento para nunca falhar em silêncio.
+Automação que confere todos os dias, sozinha, o cartão de ponto dos colaboradores: entra no sistema de ponto, lê o espelho em PDF, aplica a jornada e as regras da CLT (tolerância, atrasos, horas extras, feriados móveis) e envia um relatório formatado no Telegram do gestor.
 
-Stack: Python · GitHub Actions · Telegram Bot API · leitura de PDF por coordenadas
+- **Sem navegador:** mapeei o site com um gravador próprio (Puppeteer), e o agente refaz por HTTP só os pedidos necessários.
+- **Diagnóstico de um bloqueio invisível:** o login falhava na nuvem sem motivo aparente. Medi o acesso a partir de 40 servidores pelo mundo, identifiquei um bloqueio HTTP 403 a endereços de datacenter e levei a execução para um runner self-hosted no PC do escritório.
+- **Nunca falha em silêncio:** despertador externo com o agendamento do GitHub de reserva, novas tentativas, aviso no Telegram e envio automático dos dias que ficaram para trás quando o PC esteve desligado.
+- **Mais de 50 testes automatizados** (pytest), com um servidor falso que imita o sistema real.
+
+Stack: Python · pytest · GitHub Actions (runner self-hosted) · HTTP/requests · Telegram Bot API · leitura de PDF por coordenadas
 
 **[→ Ver repositório](https://github.com/Arthur-Egydio/Agente-Conferencia-de-Ponto)**
 
@@ -44,10 +49,10 @@ Stack: Python · GitHub Actions · Telegram Bot API · leitura de PDF por coorde
 
 | Área | Tecnologias e práticas |
 |---|---|
-| **Programação** | Python |
+| **Programação** | Python, PowerShell, testes automatizados (pytest) |
 | **Gestão de projetos** | EAP, cronograma, caminho crítico, curva S (planejado x realizado) |
 | **Financeiro e orçamentos** | Levantamento de quantitativos, propostas técnico-comerciais, controle de custos |
-| **Produtividade e automação** | ClickUp, GitHub Actions, Telegram Bot API, automação de relatórios e documentos |
+| **Produtividade e automação** | ClickUp, GitHub Actions (CI e runner self-hosted), Telegram Bot API, integração HTTP / web scraping, automação de relatórios e documentos |
 | **Ferramentas** | Excel avançado, Git, GitHub |
 
 ---
