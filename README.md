@@ -30,11 +30,13 @@ Estou unindo essa vivência operacional ao estudo de **Engenharia da Computaçã
 
 ### 🚀 Projeto em destaque
 
-**🤖 Agente de IA para Relatório de Ponto**
+**🤖 [Agente de Conferência de Ponto](https://github.com/Arthur-Egydio/Agente-Conferencia-de-Ponto)**
 
-Agente em Python que automatiza a conferência do ponto dos colaboradores, com aviso automático de inconsistências — reduzindo trabalho manual e erros no controle de frequência.
+Automação que confere todos os dias, sozinha, o cartão de ponto dos colaboradores: entra no sistema de ponto, lê o espelho em PDF, aplica a jornada e as regras da CLT (tolerância, atrasos, horas extras, feriados móveis) e envia um relatório formatado no Telegram do gestor — com dupla camada de agendamento para nunca falhar em silêncio.
 
-*Repositório privado — disponível sob solicitação.*
+Stack: Python · GitHub Actions · Telegram Bot API · leitura de PDF por coordenadas
+
+**[→ Ver repositório](https://github.com/Arthur-Egydio/Agente-Conferencia-de-Ponto)**
 
 ---
 
@@ -45,7 +47,7 @@ Agente em Python que automatiza a conferência do ponto dos colaboradores, com a
 | **Programação** | Python |
 | **Gestão de projetos** | EAP, cronograma, caminho crítico, curva S (planejado x realizado) |
 | **Financeiro e orçamentos** | Levantamento de quantitativos, propostas técnico-comerciais, controle de custos |
-| **Produtividade e automação** | ClickUp, automação de relatórios e documentos |
+| **Produtividade e automação** | ClickUp, GitHub Actions, Telegram Bot API, automação de relatórios e documentos |
 | **Ferramentas** | Excel avançado, Git, GitHub |
 
 ---
